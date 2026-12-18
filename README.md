@@ -113,9 +113,9 @@ The test suite covers standard chunking behavior, boundary conditions, empty doc
 
 - [x] Fixed-size chunking
 - [x] Overlapping chunking
-- [ ] Sentence-based chunking
-- [ ] Paragraph-based chunking
-- [ ] Token-based chunking
+- [x] Sentence-based chunking
+- [x] Paragraph-based chunking
+- [x] Token-based chunking
 - [ ] Document ingestion and metadata extraction
 - [ ] Embedding generation
 - [ ] Vector storage and indexing
