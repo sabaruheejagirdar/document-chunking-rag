@@ -76,17 +76,23 @@ def chunk_by_token(
     return chunks
 
 if __name__ == "__main__":
-    text = """Authentication verifies user identity.
-Authorization controls resource access.
-
-Encryption protects sensitive information.
+    text = """Authentication verifies user identity. Authorization controls resource access. Encryption protects sensitive information.
 Monitoring identifies suspicious activities."""
 
-    print("Word-based chunking:")
+    print("\n1. Fixed-size word chunking:")
+    print(chunk_document(text, chunk_size=6, overlap=0))
+
+    print("\n2. Overlapping word chunking:")
     print(chunk_document(text, chunk_size=6, overlap=2))
 
-    print("\nSentence-based chunking:")
+    print("\n3. Sentence-based chunking:")
     print(chunk_by_sentence(text, chunk_size=2))
 
-    print("\nParagraph-based chunking:")
+    print("\n4. Paragraph-based chunking:")
     print(chunk_by_paragraph(text))
+
+    print("\n5. Token-based chunking without overlap:")
+    print(chunk_by_token(text, chunk_size=6, overlap=0))
+
+    print("\n6. Token-based chunking with overlap:")
+    print(chunk_by_token(text, chunk_size=6, overlap=2))
